@@ -120,7 +120,7 @@ After completing these practicals, I gained knowledge of:
 
 # 📌 Author
 
-**TUNGALA LOKESH NAGA SAI**
+**Hanmamolla Radha krishna**
 
 **B.Tech – Artificial Intelligence & Machine Learning**
 
